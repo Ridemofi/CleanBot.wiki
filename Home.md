@@ -22,6 +22,7 @@ New here? Start with **[Getting Started](Getting-Started)**.
 - **[Managing Bots](Managing-Bots)** — invite, summon, spawn, recruit, and save bot presets.
 - **[Bot Behavior](Bot-Behavior)** — roles, rotations, movement, and loot.
 - **[Gear & Bags](Gear-And-Bags)** — equipment, inventory, vendors, trading, banking, and quests.
+- **[Professions](Professions)** — bot profession skill progress, recipes, filters, crafting, and target enchantments.
 - **[Settings](Settings)** — appearance, behavior toggles, and the action bar.
 
 ## Reference
