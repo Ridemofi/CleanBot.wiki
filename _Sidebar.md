@@ -9,6 +9,8 @@
 - [[Managing Bots|Managing-Bots]]
 - [[Bot Behavior|Bot-Behavior]]
 - [[Gear And Bags|Gear-And-Bags]]
+- [[Professions|Professions]]
+- [[Spellbook|Spellbook]]
 - [[Settings|Settings]]
 
 **Reference**
@@ -18,6 +20,3 @@
 - [[Bridge Protocol|Bridge-Protocol]]
 - [[Debug Tools|Debug-Tools]]
 
-**Other**
-
-- [[Professions|Professions]]

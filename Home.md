@@ -8,10 +8,11 @@ a right-click menu, and an optional floating action bar — instead of memorizin
 
 ## Quick start
 
-1. Install the addon into your `Interface/AddOns` folder.
+1. Install the addon into your `Interface/AddOns/CleanBot` folder.
 2. Type **`/cb`** (or **`/cleanbot`**), or left-click the wrench on your minimap.
-3. *(Optional)* Install the [MultiBot Bridge](Bridge-Protocol) server module for silent,
-   instant control. Without it, CleanBot falls back to whispers — everything still works.
+3. *(Optional)* Install the [MultiBot Bridge](Bridge-Protocol) server module for structured
+   bot data and fewer command whispers. Some commands still use whispers with it installed.
+   Most features also work without it, though Spellbook and Professions require the bridge.
 
 New here? Start with **[Getting Started](Getting-Started)**.
 
@@ -23,6 +24,7 @@ New here? Start with **[Getting Started](Getting-Started)**.
 - **[Bot Behavior](Bot-Behavior)** — roles, rotations, movement, and loot.
 - **[Gear & Bags](Gear-And-Bags)** — equipment, inventory, vendors, trading, banking, and quests.
 - **[Professions](Professions)** — bot profession skill progress, recipes, filters, crafting, and target enchantments.
+- **[Spellbook](Spellbook)** — inspect learned spells, search abilities, and order dual-click casting.
 - **[Settings](Settings)** — appearance, behavior toggles, and the action bar.
 
 ## Reference
